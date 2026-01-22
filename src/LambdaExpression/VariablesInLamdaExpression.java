@@ -34,7 +34,7 @@ public class VariablesInLamdaExpression {
         };
 
         Employeee emp1 = new Employeee() {
-            int a = 1000;
+            final int a = 1000;
             @Override
             public int getSalary() {
                 return a;
