@@ -1,0 +1,15 @@
+issue jo pahle tha:
+    1. MUTABLE: unse date ya time jo create karte the vo mutable hote tha, usse ek isseue tha ki jb hmara object mutable h to koi issue nhi h, jaise ki hmara koi variable string h to vo string hi rahegaa, pahle jo time and date create hote the unse ye sure nhi the ki vo date and time same hi rahegaa, vo change bhi ho sakta tha. Ab jo new date and time class ayii h unse hm date and time easly create kr sakte h and ab vo immutable bhi rahegaa, isse consistency bani rahegii, thread safe bhi rahegaa jisse ki bugs ke kam chance rahengee
+    2. Confusing: jo pahle system tha date and time create karne ke liye vo kaffi confusing tha, but jo abhi java 8 me nya aaya h vo kaafi design and simple bhi h
+    3. Limited functionality provide karti thi jb hm zones ki baat karte h to, time diffrence me bhi issue hota tha find out karne me
+
+
+All classes
+1. LocalDate: Represents a date without a time zone.
+2. LocalTime: Represents a time without a date or time zone.
+3. LocalDateTime: Represents a date and time without a time zone.
+4. Zoned Date Time: Represents a date and time with a time zone.
+5. Instant: Represents an instantaneous point on the timeline, typically used for machine timestamps.
+6. Duration: Represents a duration of time between two points in time.
+7. Period: Represents a period of time between two dates.
+8. DateTimeFormatter: Formats and parses dates and times.
